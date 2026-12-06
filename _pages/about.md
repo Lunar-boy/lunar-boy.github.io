@@ -9,21 +9,25 @@ redirect_from:
 
 I am **Ellis C. Wu**, an M.Sc. student in
 **Computational Modeling and Simulation** at
-**Technische Universität Dresden**, specializing
-in Visual Computing.
+**Technische Universität Dresden**.
 
-My research interests lie at the intersection of
-**Artificial Intelligence Theory, Neural Network
-Architectures, and Efficient Computing Systems**.
+I am particularly interested in understanding and developing intelligent systems from first principles, bridging mathematical foundations, architectural innovations, and hardware-efficient implementations.
 
-## Research Interests
 
-- **AI Theory:** Generalization, reasoning, and representation learning.
-- **Neural Architectures:** Transformers,
-  State Space Models, and efficient attention.
-- **AI Systems:** High-performance computing,
-  GPU acceleration, and distributed training.
-- **Physical AI:** World Action models and vision-language-action models.
+## Professional Experience
+
+### HPC Student Research Assistant
+**Center for Information Services and High
+Performance Computing (ZIH), TU Dresden**
+
+- HPC software deployment and automation.
+- CI/CD pipelines for scientific software.
+- GPU computing and cluster infrastructure.
+
+## Education
+
+**M.Sc. Computational Modeling and Simulation**  
+Technische Universität Dresden, Germany
 
 ## Research Projects
 
@@ -52,24 +56,6 @@ physics-based pick-and-place simulation.
 
 
 
-## Professional Experience
-
-### HPC Student Research Assistant
-**Center for Information Services and High
-Performance Computing (ZIH), TU Dresden**
-
-- HPC software deployment and automation.
-- CI/CD pipelines for scientific software.
-- GPU computing and cluster infrastructure.
-
-## Education
-
-**M.Sc. Computational Modeling and Simulation**  
-Technische Universität Dresden, Germany
-
-**B.Eng. Computer Science and Technology**  
-North China Institute of Aerospace Engineering,
-China
 
 ## Contact
 
